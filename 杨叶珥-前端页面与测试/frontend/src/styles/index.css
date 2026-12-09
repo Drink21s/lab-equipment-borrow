@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #f5f7fa;
+}
+
+.page-container {
+  padding: 16px;
+}
+
+.search-bar {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.table-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.overdue-text {
+  color: #f56c6c;
+  font-weight: bold;
+}
